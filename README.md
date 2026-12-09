@@ -6,7 +6,7 @@ An offline, multilingual Windows x64 tool for converting existing Thief Gold/New
 
 ## Download
 
-[Converter v0.4 preview and matching VIP Bridge downloads](https://github.com/ricviper/Thief-VIP-Converter/releases/tag/v0.4.0-preview)
+[Converter v0.4 community release and matching VIP Bridge downloads](https://github.com/ricviper/Thief-VIP-Converter/releases/tag/v0.4.0-preview)
 
 Extract the entire converter ZIP and run VIPConverter.cmd. Windows PowerShell 5.1 and Windows Forms are required. The interface language is independent of the translation profile.
 
@@ -44,3 +44,6 @@ Windows GUI v0.4 approved by maintainer. Italian Golden Book Campaign loaded Ita
 ## License and credits
 
 MIT for the project source; Go runtime remains under its own license. Third-party translations and game resources retain their respective rights. See LICENSE and GO-LICENSE.txt. STR encoding format research: https://github.com/neoru-droid/thief-remastered-ru (independent implementation).
+## Community testing
+
+Help us validate languages and campaigns worldwide. [Report results or problems](https://github.com/ricviper/Thief-VIP-Converter/issues), including FM/version, game platform/version, translation and game languages, encoding settings, Bridge edition, and which resources worked (books, objectives, maps, dialogue and cinematic subtitles).
