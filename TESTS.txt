@@ -1,0 +1,16 @@
+english: 120 files, archive CRC, UTF-8, header, text equivalence and paths OK; source fallback cp1252
+french: 120 files, archive CRC, UTF-8, header, text equivalence and paths OK; source fallback cp850
+german: 120 files, archive CRC, UTF-8, header, text equivalence and paths OK; source fallback cp850
+italian: 120 files, archive CRC, UTF-8, header, text equivalence and paths OK; source fallback cp1252
+russian: 120 files, archive CRC, UTF-8, header, text equivalence and paths OK; source fallback cp1251
+Spanish: 120 files, archive CRC, UTF-8, header, text equivalence and paths OK; source fallback cp850
+japanese: synthetic STR/SUB/binary fixture OK
+chinese-traditional: synthetic STR/SUB/binary fixture OK
+chinese-simplified: synthetic STR/SUB/binary fixture OK
+portuguese: synthetic STR/SUB/binary fixture OK
+polish: synthetic STR/SUB/binary fixture OK
+czech: synthetic STR/SUB/binary fixture OK
+other: synthetic STR/SUB/binary fixture OK
+No Windows GUI or game runtime tests performed.
+
+V0.4: nove catálogos de interface com as mesmas chaves; núcleo e fontes Go idênticos à v0.3. Teste visual e execução Windows pendentes.
