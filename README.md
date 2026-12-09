@@ -1,5 +1,8 @@
 # Thief VIP Converter
 
+> **Development and testing notice:** Thief VIP Converter is currently in an active community testing phase. Initial results have been very promising, but full compatibility across languages, fan missions, subtitles and game editions has not yet been established. We are collecting real-world reports from players and translators to help validate and improve the tool. Please share your successes and any issues through [GitHub Issues](https://github.com/ricviper/Thief-VIP-Converter/issues).
+
+
 From Taffers, for Taffers. — Conselho dos Guardiões
 
 An offline, multilingual Windows x64 tool for converting existing Thief Gold/NewDark fan mission translation ZIPs into Thief Remastered KPF packages. It converts encoding and packages resources; it does not translate or rewrite the text. Existing language-folder names may be normalized to the selected target profile; generic paths and binary resources are preserved.
