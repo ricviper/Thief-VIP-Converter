@@ -1,8 +1,8 @@
-# Thief VIP Converter
+# VIP_Thief FM Translation Converter
 
 Thief Gold FM translations to Thief Remastered
 
-> **Development and testing notice:** Thief VIP Converter is currently in an active community testing phase. Initial results have been very promising, but full compatibility across languages, fan missions, subtitles and game editions has not yet been established. We are collecting real-world reports from players and translators to help validate and improve the tool. Please share your successes and any issues through [GitHub Issues](https://github.com/ricviper/Thief-VIP-Converter/issues).
+> **Development and testing notice:** VIP_Thief FM Translation Converter is currently in an active community testing phase. Initial results have been very promising, but full compatibility across languages, fan missions, subtitles and game editions has not yet been established. We are collecting real-world reports from players and translators to help validate and improve the tool. Share test results and suggestions in [GitHub Discussions](https://github.com/ricviper/VIP_Thief-FM-Translation-Converter/discussions), and reproducible bugs in [GitHub Issues](https://github.com/ricviper/VIP_Thief-FM-Translation-Converter/issues).
 
 
 From Taffers, for Taffers. — Conselho dos Guardiões
@@ -13,12 +13,12 @@ The VIP Converter is an offline Windows x64 utility that converts existing Thief
 
 **Two separate tools, two distinct jobs:**
 
-- **Thief VIP Converter:** converts existing Thief Gold FM translations for use in Thief Remastered.
+- **VIP_Thief FM Translation Converter:** converts existing Thief Gold FM translations for use in Thief Remastered.
 - **[Thief VIP Bridge](https://github.com/ricviper/Thief-VIP-Bridge):** a separate campaign-aware resource loading priority manager for Thief Remastered. It does not convert translations.
 
 ## Download
 
-[Converter v0.4 community release and matching VIP Bridge downloads](https://github.com/ricviper/Thief-VIP-Converter/releases/tag/v0.4.0-preview)
+[Converter v0.4 community release and matching VIP Bridge downloads](https://github.com/ricviper/VIP_Thief-FM-Translation-Converter/releases/tag/v0.4.0-preview)
 
 Extract the entire converter ZIP and run VIPConverter.cmd. Windows PowerShell 5.1 and Windows Forms are required. The interface language is independent of the translation profile.
 
@@ -58,4 +58,6 @@ Windows GUI v0.4 approved by maintainer. Italian Golden Book Campaign loaded Ita
 MIT for the project source; Go runtime remains under its own license. Third-party translations and game resources retain their respective rights. See LICENSE and GO-LICENSE.txt. STR encoding format research: https://github.com/neoru-droid/thief-remastered-ru (independent implementation).
 ## Community testing
 
-Help us validate languages and campaigns worldwide. [Report results or problems](https://github.com/ricviper/Thief-VIP-Converter/issues), including FM/version, game platform/version, translation and game languages, encoding settings, Bridge edition, and which resources worked (books, objectives, maps, dialogue and cinematic subtitles).
+Help us validate languages and campaigns worldwide. [Share test results and suggestions](https://github.com/ricviper/VIP_Thief-FM-Translation-Converter/discussions) or [report reproducible bugs](https://github.com/ricviper/VIP_Thief-FM-Translation-Converter/issues), including FM/version, game platform/version, translation and game languages, encoding settings, Bridge edition, and which resources worked (books, objectives, maps, dialogue and cinematic subtitles).
+
+Successful tests are just as welcome as failures. Please do not upload copyrighted game assets.
